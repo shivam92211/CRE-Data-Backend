@@ -28,3 +28,4 @@ class Settings(BaseSettings):
 
 
 settings = Settings()
+os.makedirs(settings.data_dir, exist_ok=True)
